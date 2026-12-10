@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Agronomist</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="main-panel">
+            <div class="header">
+                <nav class="navbar">
+                    <img src="img/logo.png" alt="Agronomist Corner Logo" class="logo">
+                    <ul class="nav-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="crops.html">Crops</a></li>
+                        <!-- <li><a href="farming-techniques.html">Farming Techniques</a></li> -->
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <a href="checkout.html" class="cart-link"><i class="fas fa-shopping-cart"></i></a>
+                </nav>               
+            </div>
+            <h1>Contact Us</h1>
+        </div>
+        <div class="contact-form">
+            <div class="left">
+                <h2>For more information, get in touch!</h2>
+                <p class="address">
+                    <address>
+                        <a href="https://maps.google.com/?q=Kurai, Mwurwi, Zimbabwe" target="_blank"><i class="fas fa-map-marker-alt"></i></a><br>
+                        <a href="tel:+263782804696" target="_blank"><i class="fas fa-phone"></i></a><br>
+                        <a href="mailto:info@agronomistcorner.com" target="_blank"><i class="fas fa-envelope"></i></a><br>
+                    </address>
+                </p>
+                <div class="contact-links">
+                    <a href="https://wa.me/263782804696" target="_blank" class="whatsapp-link"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.facebook.com/agronomistcorner" target="_blank" class="facebook-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/agronomistcorner" target="_blank" class="instagram-link"><i class="fab fa-instagram"></i></a> 
+                    <a href="https://www.youtube.com/agronomistcorner" target="_blank" class="youtube-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <!-- contact form -->
+            <form action="whatsapp://+263782804696send?text=Hello, I would like to know more about your services." method="post" class="right">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Agronomist Corner. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+:root {
+    /* color scheme */
+    --primary-color: #023b11;
+    --secondary-color: #f5f5f5;
+    --primary-light: #ffffff;
+
+    /* fonts */
+    --font-family: 'Arial', sans-serif;
+    --font-size: 1rem;
+    --font-heading: 2rem;
+    --font-subheading: 1.25rem;
+    --heading-font-family: 'Helvetica', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-family);
+    font-size: var(--font-size);
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    margin: 0;
+    line-height: 1.7;
+    /* display: flex; */
+}
+
+h1 {
+    text-decoration: underline;
+}
+
+/* Nav bar */
+.main-panel {
+    min-height: 90vh;
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    background-image: url('img/fish.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav {
+    margin-top: 5%;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 1rem;
+    position: fixed;
+    width: 90%;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 1rem;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 8px  rgba(0, 0, 0, 0.5);
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 3.5rem;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: var(--primary-light);
+    font-weight: 600;
+    position: relative;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: var(--primary-light);
+    left: 50%;
+    bottom: 0;
+    transition: width 0.3s ease;
+}
+
+.nav-links li a:hover::after {
+    width: 100%;
+    left: 0;
+}
+.logo {
+    width: 100px;
+    height: 100px;
+    margin-right: 1rem;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.cart-link {
+    position: absolute;
+    right: 4rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--primary-light);
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+/* About Section */
+
+/* Crops */
+
+/* Shop */
+
+/* Contact Form */
+.contact-form {
+    display: block;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    /* background-image: url('img/maize.jpg'); */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.contact-form .right {
+    display: block;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+}
+
+.right {
+    position: relative;
+} 
+
+input {
+    padding: 10px 20px;
+    border-radius: 100px;
+    border: 1px solid var(--primary-color);
+}
+
+textarea {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 1px solid var(--primary-color);
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 100px;
+    border: 1px solid var(--primary-color);
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    color: black;
+    cursor: pointer;
+}
+
+/* footer */
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--primary-color);
+    color: var(--primary-light);
+    padding: 20px 0;
+    position: relative;
+    /* bottom: 0; */
+}
+
+footer p {
+    margin: 0;
+    font-size: var(--font-size);
+    bottom: 10px;
+}
